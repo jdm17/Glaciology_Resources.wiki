@@ -9,7 +9,7 @@ Let Joanna know (jdmill [at] mit.edu or over slack) if you'd like to see anythin
 Immensely useful resource for general terminology and glaciology specific research
 * [IPCC Special Report on the Ocean and Cryosphere](https://www.ipcc.ch/srocc/) \
 Exhaustive report connecting glaciological research with the rest of the world
-* ?
+* Page for useful [[Textbooks]] 
 
 ***
-#### Check out more specific information pertaining to [[Rheology Resources]], and
+#### Check out more specific information pertaining to [[Rheology Resources]], and links to BRYAN'S PYTHON NOTEBOOKS.
