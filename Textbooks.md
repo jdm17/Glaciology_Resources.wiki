@@ -1,1 +1,1 @@
-[Project Presentation](Glaciology_Resources/Creep and Fracture of Ice by Erland M. Schulson, Paul Duval (z-lib.org).pdf "Project Presentation PDF")
+Cuffey & 
