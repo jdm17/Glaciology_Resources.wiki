@@ -12,4 +12,7 @@ Exhaustive report connecting glaciological research with the rest of the world
 * Page for useful [[Textbooks]] 
 
 ***
-#### Check out more specific information pertaining to [[Rheology Resources]], and links to BRYAN'S PYTHON NOTEBOOKS.
+#### More specific information pertaining to:\
+Joanna's work at [[Joanna's Resources]]\
+Meghana's work at [[Meghana's Resources]]
+and links to BRYAN'S PYTHON NOTEBOOKS.
