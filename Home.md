@@ -12,7 +12,7 @@ Exhaustive report connecting glaciological research with the rest of the world
 * Page for useful [[Textbooks]] 
 
 ***
-#### More specific information pertaining to:\
+#### More specific information pertaining to...
 Joanna's work at [[Joanna's Resources]]\
 Meghana's work at [[Meghana's Resources]]
 and links to BRYAN'S PYTHON NOTEBOOKS.
