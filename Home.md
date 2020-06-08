@@ -21,4 +21,3 @@ Introduction to viewing and transforming optical and radar satellite imagery in 
 #### More specific information pertaining to...
 Joanna's work at [[Joanna's Resources]]\
 Meghana's work at [[Meghana's Resources]]
-and links to BRYAN'S PYTHON NOTEBOOKS.
